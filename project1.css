@@ -1,0 +1,81 @@
+*{margin:0;
+  padding:0;
+  box-sizing:border-box;
+  }
+ body{
+	 background-color:#e9eaee;
+	 color:#222;
+	 font-family:Arial,Helvetica,sans-serif;
+ } 
+ .logo{
+	 text-align:center;
+	 padding:25px 0 15px;
+ }
+ .logo h1{
+	 font-size:42px;
+	 letter-spacing:3px;
+	 color:#1e2d4d;
+	 font-weight:lighter;
+ }
+ .title-bar{
+	 background-color: #243c94;
+	 padding:22px;
+	 text-align:center;
+	 box-shadow:0 4px 10px rgba(0,0,0,0.25);
+ }
+ .title-bar h2{
+	 color:white;
+	 font-size:42px;
+	 font-weight:bold;
+ }
+ main{
+	 width:80%;
+	 margin:50px auto;
+ }
+ .content-box{
+    background-color: #f9f9f9;
+    border: 5px solid #7d7d7d;
+    border-radius: 25px;
+    padding: 35px;
+    margin-bottom: 40px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+.content-box h3{
+	color:#243c94;
+	font-size:24px;
+	margin-bottom:20px;
+}
+.content-box p{
+	font-size:18px;
+	line-height:1.9;
+	margin-bottom:20px;
+	text-align:justify;
+}
+.button-containeer{
+	text-align:center;
+	margin:70px 0;
+}
+.button-containeer button{
+	background-color: #243c94;
+    color: white;
+    border: none;
+    padding: 20px 45px;
+    font-size: 24px;
+    border-radius: 18px;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+.button-containeer button:hover{
+	background-color:#1b2f78;
+	transform:scale(1.05);
+	}
+footer{
+	background-color: #243c94;
+    text-align: center;
+    padding: 25px;
+}	
+footer p{
+	color:white;
+	font-size:20px;
+}

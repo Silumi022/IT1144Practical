@@ -1,0 +1,51 @@
+body{
+	padding:0;
+	margin:0;
+	font-family:sans-serif;
+	background-color:#a6a6a6;
+}
+.header{
+	display:flex;
+	justify-content:inline;
+	
+}
+.logo{
+	padding:20px;
+	margin:20px;
+	}
+img {
+	border-radius:50%;
+	width:200px;
+	height:200px;
+}	
+.new{
+	justify-content:center;
+	
+	}	
+h1{
+	position:absolute;
+	left:40%;
+	top:20%;
+}
+nav {
+	display:flex;
+	justify-content:center;
+	list-style-type:none;
+	gap:100px;
+}
+nav a{text-decoration:none;
+
+}
+nav a:hover{
+	color:black;
+	background-color:blue;
+}
+.cover-photo{
+	width:100%;
+	object-fit:cover;
+	border-radius:0;
+	max-height:1200px;
+	height:600px;
+	display:block;
+}
+	

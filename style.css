@@ -1,4 +1,4 @@
-/*RESET & BASE STYLES */
+
 
 * {
     margin: 0;
@@ -138,7 +138,7 @@ body.dark .dark-toggle {
     transform: none !important;
 }
 
-/* HERO SECTION (HOME PAGE) */
+/* HERO SECTION  */
 .hero {
     text-align: center;
     padding: 3.5rem 0 2.5rem;
@@ -229,7 +229,7 @@ body.dark .stats {
     color: #4a6cf7;
 }
 
-/* QUIZ SETUP CARD (QUIZ PAGE) - MUCH WIDER */
+/* QUIZ SETUP CARD (QUIZ PAGE)  */
 
 .quiz-setup {
     max-width: 950px;
